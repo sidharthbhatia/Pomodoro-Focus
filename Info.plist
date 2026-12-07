@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleIdentifier</key><string>local.pomodorofocus</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundleName</key><string>Pomodoro Focus</string>
+  <key>CFBundleExecutable</key><string>PomodoroFocus</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.1</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSCameraUsageDescription</key><string>After a spell with no input, looks for a face to tell whether you are still there. Nothing is saved or sent.</string>
+  <key>NSCameraUseContinuityCameraDeviceType</key><true/>
+  <key>NSAppleEventsUsageDescription</key><string>Reads the title and address of the current browser tab to tell whether it is part of your task.</string>
+  <key>NSDocumentsFolderUsageDescription</key><string>Saves the focus session log if you choose a folder in Documents.</string>
+</dict></plist>

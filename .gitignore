@@ -1,0 +1,5 @@
+build/
+Backups/
+.DS_Store
+HANDOFF.md
+CHANGELOG.md
